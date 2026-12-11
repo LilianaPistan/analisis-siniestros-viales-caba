@@ -1,4 +1,3 @@
-
 # Análisis de Siniestros Viales en CABA (2019-2025)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
@@ -21,9 +20,9 @@ Proyecto final de la materia *Elementos de Aprendizaje de Máquina y Big Data* �
 
 ### Evolución anual y contraste horario
 
-![Evolución anual](img/evolucion_anual.png)
+![Evolución anual](img/Siniestros%20por%20A%C3%B1o%20y%20porcentaje%20de%20graves%20y%20mortales.png)
 
-![Gravedad según la hora](img/gravedad_hora.png)
+![Gravedad según la hora](img/cantidad%20de%20siniestros.png)
 
 ---
 
@@ -35,7 +34,7 @@ Se proyectaron **62.787 siniestros geolocalizados** a kilómetros reales y se ev
 - La **Zona 1** (centro/este, Comuna 1) alcanza **520,6 siniestros/km²** (2,4 veces más que la Zona 6 en el sudoeste), pero registra la menor proporción de gravedad (**4,6%**).
 - La **Zona 4** (norte de CABA) concentra la mayor severidad (**5,9%**).
 
-![Zonas K-means](img/zonas_kmeans.png)
+![Zonas K-means](img/Mapa%20zona%20de%20siniestros.png)
 
 ### 2. Clasificación de riesgo de gravedad
 Se detectó un **sesgo no aleatorio en los datos faltantes** (los casos graves se documentan con mayor detalle que los leves), por lo que se evitó imputar valores artificiales y se entrenó sobre **30.869 casos completos** (29 variables).
@@ -51,7 +50,7 @@ Para evitar fuga de datos se aplicó partición 80/20 y validación cruzada de 5
 - **Evaluación final en test (Regresión Logística, n = 6.158):** **AUC = 0,700**, Balanced Accuracy = **0,640**, Sensibilidad = **60,3%**, Especificidad = **67,6%**.
 - **Variables que más aumentan el riesgo:** ser peatón (`+0,340`), horario nocturno (`+0,241`), choque contra objeto fijo (`+0,221`), edad (`+0,199`), sexo masculino (`+0,187`), contraparte transporte público (`+0,174`) y circular en moto (`+0,172`).
 
-![Coeficientes Regresión Logística](img/coeficientes_logistica.png)
+![Coeficientes Regresión Logística](img/Coeficiente%20%28variables%20escaladas%29.png)
 
 ---
 
@@ -64,11 +63,10 @@ Para evitar fuga de datos se aplicó partición 80/20 y validación cruzada de 5
 
 ## Contenido del repositorio
 
-- `Proyecto_Final_Pistan_Almazan_Monleon.ipynb`: notebook completo y reproducible (descarga automáticamente los CSV oficiales si no están en local).
-- `Proyecto_final_Pistan_Almazan_Monleon.pdf`: informe ejecutivo del proyecto.
+- `Proyecto_Final_Pistan_Monleon_Almazan.ipynb`: notebook completo y reproducible (descarga automáticamente los CSV oficiales si no están en local).
 - `img/`: visualizaciones principales del análisis.
 
-## Equipo — Grupo 15
+## Equipo
 
 - **Liliana Pistán** — [GitHub](https://github.com/LilianaPistan)
 - **Alejandro Almazán**
